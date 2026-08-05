@@ -1,4 +1,4 @@
-## 🤖 Applied Artificial Intelligence
+## Applied Artificial Intelligence
 
 A centralized repository for storing and sharing research papers, publications, and thought leadership developed by fellows and contributors. Our work explores:
 - **AI Ethics:** Embedding human values, accountability, and responsibility from design to deployment.
