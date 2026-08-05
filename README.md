@@ -1,2 +1,7 @@
-# Applied-Artificial-Intelligence
-Curated research papers, publications, and technical insights on Applied Artificial Intelligence—focusing on ethical AI, policy toolkits, AI governance, and climate solutions for a human-centered digital economy.
+## 🤖 Applied Artificial Intelligence
+
+A centralized repository for storing and sharing research papers, publications, and thought leadership developed by fellows and contributors. Our work explores:
+- **AI Ethics:** Embedding human values, accountability, and responsibility from design to deployment.
+- **Policy Toolkits:** Developing frameworks to guide responsible, transparent, and equitable AI usage.
+- **AI Governance:** Establishing structured accountability and risk management for autonomous systems.
+- **AI for Climate:** Applying data-driven models and technologies to accelerate sustainability and environmental resilience.
